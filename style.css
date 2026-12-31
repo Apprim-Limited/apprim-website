@@ -22,3 +22,19 @@ dt{color:var(--soft)}dd{margin:0}
 @media (max-width:34rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.9rem}.hero{padding-top:2.5rem;padding-bottom:3.5rem}}
 footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--soft);font-size:.925rem}
 .doc{padding-top:2rem;padding-bottom:4rem}.doc h1{font-size:clamp(2rem,6vw,3rem)}.doc h2{margin-top:2.25rem;font-size:1.25rem;margin-bottom:.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+nav a{color:var(--ink);text-decoration:none}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,24rem);gap:3rem;align-items:center}
+.shots{display:flex;gap:1.25rem;justify-content:center;align-items:flex-start}
+.shot{display:block;width:min(100%,15rem);height:auto;border-radius:1.6rem;border:5px solid #15241d;background:#fff}
+.pair .shot{width:calc(50% - .625rem);border-radius:1.25rem}.pair .shot+.shot{margin-top:3rem}
+.band{padding:4rem 0}.band.qr{background:#e6e7fb;color:#1b1a4b}.band.game{background:#ffd60a;color:#15130a}
+.band p{color:inherit}.band a{color:inherit;font-weight:600}
+.band h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.02em}
+.tag{font-size:.925rem;font-weight:600;margin:0 0 .5rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:3rem;align-items:center;padding:2.5rem 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}.row h2{margin-bottom:.6rem}
+.list{padding-left:1.2rem;margin:0 0 1rem;max-width:62ch}.list li{margin:.35rem 0}
+.vs{border:4px solid #15130a;border-radius:.75rem;overflow:hidden;color:#fff;font-weight:800;font-size:1.35rem;line-height:1.25;max-width:24rem;width:100%}
+.vs div{padding:2.2rem 1.4rem}.vs .a{background:#c62834}.vs .b{background:#2454c9}.vs span{display:block;background:#15130a;text-align:center;padding:.3rem;font-size:1rem}
+@media (max-width:48rem){.split,.row{grid-template-columns:minmax(0,1fr);gap:2rem}.band{padding:3rem 0}header .wrap{flex-wrap:wrap;gap:1rem}}
